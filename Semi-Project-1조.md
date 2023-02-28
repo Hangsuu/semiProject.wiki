@@ -7,3 +7,9 @@
 |나애연|naaaaann|
 |현태호|qkekthfl20|
 |두윤기|dooshine|
+
+## 역할담당
+
+### UI/CSS: 나애연, 두윤기
+### ERD Cloud: 박종권
+### miro board:
