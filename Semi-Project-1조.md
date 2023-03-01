@@ -1,12 +1,12 @@
 # 팀 소개
 ## 팀원
-|이름|Github Name|대표아이디|
+|이름|Github Name|Email|
 |-----|-----|-----|
-|오행서(Leader)|Hangsuu||
-|박종권|ishouldtryit||
+|오행서(Leader)|Hangsuu|ohhangsu@naver.com|
+|박종권|ishouldtryit|ishuldtryit@naver.com|
 |나애연|naaaaann||
 |현태호|qkekthfl20||
-|두윤기|dooshine||
+|두윤기|dooshine|doyungi0304@gmail.com|
 
 ## 프로젝트 설계
 * ERD: <https://www.erdcloud.com/d/uXDsxcDYaQpq7WjXj>
