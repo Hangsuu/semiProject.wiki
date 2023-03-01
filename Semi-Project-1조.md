@@ -8,6 +8,10 @@
 |현태호|qkekthfl20|
 |두윤기|dooshine|
 
+## 프로젝트 설계
+* ERD: <https://www.erdcloud.com/d/uXDsxcDYaQpq7WjXj>
+* miro board: <https://miro.com/app/board/uXjVPiuG-Bs=/>
+
 ## 역할담당
 
 ### UI/CSS: 나애연, 두윤기
