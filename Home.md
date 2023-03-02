@@ -1,5 +1,6 @@
 # progress
-## Miro board V1 만들기
+## Miro board V1 feedback V2 만들기
+- member
 <br><br>
 
 ## ERD Cloud V2 만들기
@@ -25,6 +26,8 @@
 # Done
 ## ERD Cloud 
   - V1 생성
+    * member
+    * board
   - V1 feedback
 <br><br>
 
