@@ -1,4 +1,4 @@
-# progress
+# [ progress ]
 ## Miro board V1 feedback V2 만들기
 - member
 <br><br>
@@ -23,7 +23,7 @@
   - 로그인페이지("login" [GET, POST])
 <br><br>
 
-# Done
+# [ Done ]
 ## ERD Cloud 
   - V1 생성
     * member
