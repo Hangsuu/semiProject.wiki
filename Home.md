@@ -25,10 +25,9 @@
 
 # [ Done ]
 ## ERD Cloud 
-  - V1 생성
-    * member
-    * board
-  - V1 feedback
+  * V1
+    - 생성
+    - feedback
 <br><br>
 
 ## 홈페이지 V1(CSS, mapping) 생성
