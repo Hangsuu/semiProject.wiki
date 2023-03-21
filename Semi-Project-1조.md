@@ -16,8 +16,7 @@
 * miro board
   <https://miro.com/app/board/uXjVPiuG-Bs=/>
 * figma
- 
- <https://www.figma.com/file/hj8TBQ7Pitrl41uaty0EDL/%EC%84%B8%EB%AF%B8%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_1%EC%A1%B0?node-id=0%3A1&t=y8j1DGAvgONAIHzY-0>
+<https://www.figma.com/file/hj8TBQ7Pitrl41uaty0EDL/%EC%84%B8%EB%AF%B8%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_1%EC%A1%B0?node-id=0%3A1&t=y8j1DGAvgONAIHzY-0>
 * 포켓몬 api
   <https://pokeapi.co/docs/v2#pokemon-section>
 * 포켓몬 사이트(도감)
